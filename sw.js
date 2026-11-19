@@ -2,8 +2,8 @@
 // DuitKu v37 — Service Worker (PWA)
 // ══════════════════════════════════════════════
 
-const CACHE_NAME    = 'duitku-v37-cache';
-const CACHE_VERSION = 'v37.0';
+const CACHE_NAME    = 'duitku-v37-1-cache';
+const CACHE_VERSION = 'v37.1';
 
 const APP_SHELL = ['./', './index.html', './manifest.json'];
 
